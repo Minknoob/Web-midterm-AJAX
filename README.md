@@ -194,7 +194,7 @@ The experiment page reports push message count, received payload bytes, and push
 ## Project structure
 
 ```text
-AJAX_Topic2_Final/
+AJAX_Topic02_midterm/
 ├── app/                  # Laravel application code
 ├── bootstrap/
 ├── config/
