@@ -1,0 +1,9 @@
+{
+  "name": "ajax-topic2-websocket",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Member B WebSocket server for the Laravel AJAX Topic 2 project",
+  "main": "ws-server.js",
+  "scripts": { "start": "node ws-server.js" },
+  "dependencies": { "dotenv": "^16.4.7", "mysql2": "^3.12.0", "ws": "^8.18.0" }
+}
